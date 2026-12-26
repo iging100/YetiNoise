@@ -56,7 +56,7 @@ The window uses Microsoft WebView2, which is part of Windows 11 and of most Wind
 <details>
 <summary><b>Third-party parts</b></summary>
 
-YetiNoise uses open-source parts by others. They are listed with their licenses and sources in [THIRD-PARTY.md](THIRD-PARTY.md), and the license texts are installed with the program.
+YetiNoise uses open-source parts by others. The list, with their licenses and sources, is installed with the program, in its `licenses` folder.
 
 </details>
 
